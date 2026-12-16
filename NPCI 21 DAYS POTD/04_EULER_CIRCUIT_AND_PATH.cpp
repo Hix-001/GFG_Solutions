@@ -7,7 +7,8 @@ using namespace std;
 
 class Solution {
 public:
-    int isEulerCircuit(int V, vector<int> adj[]) {
+    int isEulerCircuit(vector<vector<int>>& adj) {
+        int V = adj.size();
         int start = -1;
         for (int i = 0; i < V; ++i) {
             if (!adj[i].empty()) {
